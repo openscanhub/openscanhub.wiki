@@ -1,4 +1,4 @@
-This is the list of people who have made fixes based on OpenScanHub mass scan reports for Fedora:
+This is the list of contributors who have made fixes in upstream and Fedora packages based on OpenScanHub reports:
 
 ```
 Alan Coopersmith - xorg-x11-server-Xwayland
