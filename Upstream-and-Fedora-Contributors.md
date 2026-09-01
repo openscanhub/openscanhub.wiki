@@ -13,6 +13,7 @@ Dirk Farin - libheif
 Frantisek Sumsal - polkit
 Jeremy Cline - pkcs11-provider
 Lasse Collin - xz
+Martijn Dekker - ksh
 Mikel Olasagasti Uranga - nss-mdns
 Panu Matilainen - rpm
 Paolo Bonzini - qemu
