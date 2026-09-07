@@ -21,4 +21,5 @@ Petr Pisar - libmodulemd
 Robin Getz - sdrangel
 Stefan Becker - libnice
 Steve Grubb - OpenSSL
+Yu Watanabe - systemd
 ```
