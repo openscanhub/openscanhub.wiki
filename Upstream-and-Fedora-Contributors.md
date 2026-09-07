@@ -18,6 +18,7 @@ Mikel Olasagasti Uranga - nss-mdns
 Panu Matilainen - rpm
 Paolo Bonzini - qemu
 Petr Pisar - libmodulemd
+Robin Getz - sdrangel
 Stefan Becker - libnice
 Steve Grubb - OpenSSL
 ```
